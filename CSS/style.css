@@ -1,0 +1,38 @@
+.smi
+{
+    height: 40px;
+    width: 40px;
+    font-size: 17px;
+    border: 1px solid;
+    border-radius: 50%;
+    text-align: center;
+}
+.text-maroon{
+    color: maroon;
+}
+.border-dotted{
+    border-bottom: 1px solid maroon;
+}
+.btn-maroon{
+    background-color: maroon;
+}
+.bg-maroon{
+    background-color: maroon;
+    
+}
+#notice{
+ height: 400px !important;
+ overflow:hidden;
+}
+.border-dashed{
+    border: 2px dotted maroon;
+}
+.heading ::after{
+    position: absolute;
+    content: '';
+    height: 5px;
+    width: 70px;
+    background-color: rgb(165, 71, 42);
+    top: 10;
+ 
+}
